@@ -1,0 +1,5 @@
+**
+!requirements.txt
+!scanner/
+!scanner/*.py
+scanner/__pycache__/
